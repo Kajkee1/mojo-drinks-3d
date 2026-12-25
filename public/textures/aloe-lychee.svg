@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1400" width="2048" height="1400">
+  <rect width="2048" height="1400" fill="#E5539B"/>
+  <g fill="#C8DC4B">
+    <path d="M680 -40 C890 -40 935 190 845 330 C770 445 710 470 660 385 C610 295 590 120 680 -40 Z"/>
+    <path d="M1145 -40 C1370 -40 1480 140 1390 295 C1315 425 1175 420 1150 285 C1125 150 1060 45 1145 -40 Z"/>
+    <path d="M640 1440 C605 1140 660 740 795 675 C920 615 955 765 905 895 C845 1055 785 1135 875 1275 C925 1350 940 1410 940 1440 Z"/>
+    <path d="M1030 1440 C1035 1295 1155 1255 1230 1170 C1320 1065 1235 935 1180 820 C1115 685 1215 580 1320 665 C1435 760 1460 1065 1405 1440 Z"/>
+    <path d="M150 -40 C440 -40 510 260 400 480 C300 680 490 840 430 1120 C380 1340 260 1440 120 1440 L-120 1440 C-20 1140 120 960 45 720 C-40 450 10 180 150 -40 Z"/>
+    <path d="M1630 180 C1775 110 1900 260 1850 455 C1805 635 1615 650 1560 495 C1510 350 1535 225 1630 180 Z"/>
+    <path d="M1575 860 C1730 790 1870 945 1835 1165 C1805 1340 1675 1440 1565 1440 L1505 1440 C1485 1190 1465 910 1575 860 Z"/>
+  </g>
+  <g fill="#141414" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <text x="786" y="128" font-size="22" font-weight="700">NO ARTIFICIAL</text>
+    <text x="786" y="152" font-size="22" font-weight="700">FLAVOURS</text>
+    <text x="1024" y="124" font-size="36" font-weight="800">LEMONADE</text>
+    <text x="1024" y="160" font-size="36" font-weight="800">WITH JUICES</text>
+    <text x="1262" y="128" font-size="22" font-weight="700">NO ARTIFICIAL</text>
+    <text x="1262" y="152" font-size="22" font-weight="700">COLOURS</text>
+  </g>
+  <circle cx="1024" cy="472" r="192" fill="#141414"/>
+  <g transform="translate(1024 472) rotate(-42)">
+    <text x="0" y="34" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="138" letter-spacing="-6">mojo</text>
+  </g>
+  <g transform="translate(1182 338) rotate(-42)">
+    <text x="0" y="0" text-anchor="middle" fill="#141414" font-family="system-ui, sans-serif" font-weight="700" font-size="18">TM</text>
+  </g>
+  <g fill="#141414" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-style="italic" font-weight="900" font-size="70">
+    <text x="1024" y="800">VIVID.</text>
+    <text x="1024" y="870">WILD.</text>
+    <text x="1024" y="940">PULSE</text>
+  </g>
+  <g transform="translate(1024 1072)" stroke="#141414" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M-10 0 Q-34 -30 -36 -54 Q-14 -34 -4 0 Z" fill="#1B7F48"/>
+    <path d="M10 0 Q34 -30 36 -54 Q14 -34 4 0 Z" fill="#1B7F48"/>
+    <path d="M-12 0 Q-10 -44 0 -72 Q10 -44 12 0 Z" fill="#53C76E"/>
+    <circle cx="0" cy="-6" r="12" fill="#F7E7EE"/>
+  </g>
+  <text x="1024" y="1168" text-anchor="middle" fill="#141414" font-family="system-ui, sans-serif" font-weight="800" font-size="50">ALOE VERA</text>
+  <text x="1024" y="1218" text-anchor="middle" fill="#141414" font-family="system-ui, sans-serif" font-weight="800" font-size="50">LYCHEE</text>
+  <text x="1340" y="1286" text-anchor="end" fill="#141414" font-family="system-ui, sans-serif" font-weight="700" font-size="24">330ml</text>
+</svg>

@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* Subtle refined scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(24, 24, 27, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(24, 24, 27, 0.4);
+}
+
+/* Slow, delicate rising cold vapor mist animations (GPU-composited) */
+@keyframes serveMistRiseA {
+  0% {
+    transform: translate3d(-2%, 14%, 0) scale(0.96);
+    opacity: 0;
+  }
+  22% {
+    opacity: 1;
+  }
+  78% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(3%, -18%, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes serveMistRiseB {
+  0% {
+    transform: translate3d(3%, 16%, 0) scale(1.0);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.95;
+  }
+  75% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate3d(-3%, -16%, 0) scale(1.14);
+    opacity: 0;
+  }
+}
+
+.animate-mist-rise-a {
+  animation: serveMistRiseA 11s ease-in-out infinite;
+}
+
+.animate-mist-rise-b {
+  animation: serveMistRiseB 14s ease-in-out -5.5s infinite;
+}
+
+.animate-mist-rise-front {
+  animation: serveMistRiseA 9.5s ease-in-out -3s infinite;
+}
